@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Quicksand:wght@300..700&family=Schoolbell&family=Varela+Round&display=swap"
+        rel="stylesheet">
+    <title>Convite | Winnie the Pooh</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+
+<body class="convite">
+
+    <div class="balao-container overflow-hidden">
+        <img src="img/balao-vermelho.png" class="balao" style="top: 10%; left: 20%;">
+        <img src="img/balao-vermelho.png" class="balao" style="top: 30%; left: 50%;">
+        <img src="img/balao-vermelho.png" class="balao" style="top: 50%; left: 80%;">
+        <img src="img/balao-vermelho.png" class="balao" style="top: 70%; left: 10%;">
+        <img src="img/balao-vermelho.png" class="balao" style="top: 20%; left: 30%;">
+        <img src="img/balao-vermelho.png" class="balao" style="top: 40%; left: 60%;">
+        <img src="img/balao-vermelho.png" class="balao" style="top: 60%; left: 40%;">
+    </div>
+
+
+    <section class="w-100 d-flex justify-content-center align-items-center overflow-hidden">
+
+        <div class="carta">
+
+            <button onclick="iniciarExplosao()" class="btn btn-primary botao-entrar"> VAMOS! </button>
+
+        </div>
+
+    </section>
+
+    <div id="explosao-amarela"></div>
+
+
+
+    <script>
+        function iniciarExplosao() {
+
+            document.getElementById('explosao-amarela').classList.add('ativa');
+
+
+            setTimeout(function () {
+                window.location.href = 'home.html';
+            }, 1000);
+        }
+    </script>
+
+
+</body>
+
+</html>
